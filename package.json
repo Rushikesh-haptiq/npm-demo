@@ -1,0 +1,16 @@
+{
+  "name": "npm-demo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Rushikesh",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cat": "^0.2.0",
+    "mongoose": "^8.17.1",
+    "underscore": "^1.13.7"
+  }
+}
